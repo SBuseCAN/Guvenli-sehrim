@@ -1,0 +1,11 @@
+backend/node_modules/
+backend/.env
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/.idea/
+mobile/.metadata
+mobile/android/.gradle/
+mobile/ios/Pods/

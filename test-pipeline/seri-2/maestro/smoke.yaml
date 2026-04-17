@@ -1,0 +1,41 @@
+appId: com.example.guvenli_sehrim_mobile
+---
+- launchApp
+- assertVisible: "Guvenli Sehrim"
+- assertVisible:
+    id: "nav_dashboard"
+- tapOn:
+    id: "nav_deprem"
+- assertVisible:
+    id: "deprem_item_0"
+    optional: true
+- tapOn:
+    id: "nav_hava"
+- assertVisible:
+    id: "hava_sehir_dropdown"
+- assertVisible:
+    id: "hava_sicaklik"
+- tapOn:
+    id: "nav_aqi"
+- assertVisible:
+    id: "aqi_deger"
+    optional: true
+- assertVisible:
+    id: "aqi_trend_grafik"
+- tapOn:
+    id: "nav_namaz"
+- assertVisible:
+    id: "namaz_kalan_sure"
+- tapOn:
+    id: "nav_doviz"
+- assertVisible:
+    id: "doviz_usd"
+    optional: true
+- assertVisible:
+    id: "doviz_favori_buton"
+- tapOn:
+    id: "nav_ayarlar"
+- assertVisible:
+    id: "ayar_tema"
+- assertVisible:
+    id: "ayar_onbellek_temizle"

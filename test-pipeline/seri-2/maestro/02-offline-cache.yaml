@@ -1,0 +1,13 @@
+appId: com.example.guvenli_sehrim_mobile
+---
+- launchApp
+- tapOn:
+    id: "nav_ayarlar"
+- tapOn:
+    id: "ayar_offline_simulasyon"
+- tapOn:
+    id: "nav_dashboard"
+- assertVisible:
+    id: "dashboard_offline_banner"
+- assertVisible:
+    id: "dashboard_deprem_card"

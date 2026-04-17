@@ -1,0 +1,13 @@
+appId: com.example.guvenli_sehrim_mobile
+---
+- launchApp
+- tapOn:
+    id: "nav_ayarlar"
+- tapOn:
+    id: "ayar_tema"
+- assertVisible:
+    id: "ayar_tema"
+- tapOn:
+    id: "nav_dashboard"
+- assertVisible:
+    id: "dashboard_hava_card"

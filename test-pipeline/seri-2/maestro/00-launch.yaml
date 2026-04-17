@@ -1,0 +1,13 @@
+appId: com.example.guvenli_sehrim_mobile
+---
+- launchApp
+- assertVisible:
+    id: "dashboard_deprem_card"
+- assertVisible:
+    id: "dashboard_hava_card"
+- assertVisible:
+    id: "dashboard_aqi_card"
+- assertVisible:
+    id: "dashboard_namaz_card"
+- assertVisible:
+    id: "dashboard_doviz_card"
