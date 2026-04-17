@@ -28,7 +28,6 @@ Future<void> main() async {
     dovizRepository: DovizRepository(api, store),
     localStore: store
   );
-  await appState.refreshAll();
 
   runApp(
     ChangeNotifierProvider.value(
@@ -63,6 +62,15 @@ class MainScaffold extends StatefulWidget {
 
 class _MainScaffoldState extends State<MainScaffold> {
   int _index = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      context.read<AppState>().refreshAll();
+    });
+  }
 
   final _pages = const [
     DashboardPage(),
